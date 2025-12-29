@@ -1,0 +1,24 @@
+# Java Backend Requirements
+# This file documents the Maven dependencies for the Spring Boot backend
+
+# Core Framework
+spring-boot-starter-web=3.2.1
+spring-boot-starter-data-jpa=3.2.1
+spring-boot-starter-security=3.2.1
+
+# Database
+mysql-connector-j=8.2.0
+h2=2.2.224 (test scope)
+
+# Development Tools
+spring-boot-devtools=3.2.1
+
+# Testing
+spring-boot-starter-test=3.2.1
+
+# Build Requirements
+java.version=17
+maven.version=3.6+
+
+# Note: Actual dependency management is handled by Maven through pom.xml
+# This file is for documentation purposes only
